@@ -1,142 +1,166 @@
 fileFormatVersion: 2
-guid: 65739b21fc3b24c4d8dea6c24ceef19e
+guid: 444549b3eed27d9418da4ae107577101
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2454933284216978766
-    second: Archaeologist Sprite Sheet_0
+      213: -5276103729279599162
+    second: Archaeologist Sprite Sheet-export_0
   - first:
-      213: -158522208245490138
-    second: Archaeologist Sprite Sheet_1
+      213: 2961302850277716036
+    second: Archaeologist Sprite Sheet-export_1
   - first:
-      213: 8966887376654365937
-    second: Archaeologist Sprite Sheet_2
+      213: -6678391302076060523
+    second: Archaeologist Sprite Sheet-export_2
   - first:
-      213: -3234027930304732083
-    second: Archaeologist Sprite Sheet_3
+      213: 1837424630956976003
+    second: Archaeologist Sprite Sheet-export_3
   - first:
-      213: 7415196747425411010
-    second: Archaeologist Sprite Sheet_4
+      213: 7752748956795932338
+    second: Archaeologist Sprite Sheet-export_4
   - first:
-      213: -2525922226374399822
-    second: Archaeologist Sprite Sheet_5
+      213: 5074938113243508104
+    second: Archaeologist Sprite Sheet-export_5
   - first:
-      213: -7614238945689653603
-    second: Archaeologist Sprite Sheet_6
+      213: 275949293742313226
+    second: Archaeologist Sprite Sheet-export_6
   - first:
-      213: 3510150025171985212
-    second: Archaeologist Sprite Sheet_7
+      213: 3240919665064214012
+    second: Archaeologist Sprite Sheet-export_7
   - first:
-      213: 2204009528225729878
-    second: Archaeologist Sprite Sheet_8
+      213: 6798148505684308189
+    second: Archaeologist Sprite Sheet-export_8
   - first:
-      213: 2260551920459043066
-    second: Archaeologist Sprite Sheet_9
+      213: 951021223360656399
+    second: Archaeologist Sprite Sheet-export_9
   - first:
-      213: -5270132188041168655
-    second: Archaeologist Sprite Sheet_10
+      213: -3174915153675345720
+    second: Archaeologist Sprite Sheet-export_10
   - first:
-      213: 437978745355056573
-    second: Archaeologist Sprite Sheet_11
+      213: -6386755780074190750
+    second: Archaeologist Sprite Sheet-export_11
   - first:
-      213: 2944477646157260464
-    second: Archaeologist Sprite Sheet_12
+      213: -982579014576515721
+    second: Archaeologist Sprite Sheet-export_12
   - first:
-      213: -4697253599075669188
-    second: Archaeologist Sprite Sheet_13
+      213: -6979403572745244474
+    second: Archaeologist Sprite Sheet-export_13
   - first:
-      213: 338721206694448372
-    second: Archaeologist Sprite Sheet_14
+      213: -1283171169055069480
+    second: Archaeologist Sprite Sheet-export_14
   - first:
-      213: 3825219752717002613
-    second: Archaeologist Sprite Sheet_15
+      213: -6531088375768968153
+    second: Archaeologist Sprite Sheet-export_15
   - first:
-      213: 3977872020262080948
-    second: Archaeologist Sprite Sheet_16
+      213: -8449070656695389562
+    second: Archaeologist Sprite Sheet-export_16
   - first:
-      213: 5915109303206190537
-    second: Archaeologist Sprite Sheet_17
+      213: -5329767376702275241
+    second: Archaeologist Sprite Sheet-export_17
   - first:
-      213: -4960532992841308561
-    second: Archaeologist Sprite Sheet_18
+      213: -3682270979325737109
+    second: Archaeologist Sprite Sheet-export_18
   - first:
-      213: 5827937757078535714
-    second: Archaeologist Sprite Sheet_19
+      213: 8060003929165166443
+    second: Archaeologist Sprite Sheet-export_19
   - first:
-      213: 6202677322100747592
-    second: Archaeologist Sprite Sheet_20
+      213: -2314926302651346871
+    second: Archaeologist Sprite Sheet-export_20
   - first:
-      213: 1612471686182842538
-    second: Archaeologist Sprite Sheet_21
+      213: -3392386349340690133
+    second: Archaeologist Sprite Sheet-export_21
   - first:
-      213: 5069352631626778692
-    second: Archaeologist Sprite Sheet_22
+      213: -8683043459763232380
+    second: Archaeologist Sprite Sheet-export_22
   - first:
-      213: 1126332432855183262
-    second: Archaeologist Sprite Sheet_23
+      213: 7261193304488588868
+    second: Archaeologist Sprite Sheet-export_23
   - first:
-      213: 2521583731363810678
-    second: Archaeologist Sprite Sheet_24
+      213: -6762517516132860286
+    second: Archaeologist Sprite Sheet-export_24
   - first:
-      213: 6009919484917891945
-    second: Archaeologist Sprite Sheet_25
+      213: -1280426511701354221
+    second: Archaeologist Sprite Sheet-export_25
   - first:
-      213: -8564747592290955323
-    second: Archaeologist Sprite Sheet_26
+      213: -6484757753111659770
+    second: Archaeologist Sprite Sheet-export_26
   - first:
-      213: -2560673859580079756
-    second: Archaeologist Sprite Sheet_27
+      213: 5227005955718689627
+    second: Archaeologist Sprite Sheet-export_27
   - first:
-      213: -272029253419062765
-    second: Archaeologist Sprite Sheet_28
+      213: 2372362550263493486
+    second: Archaeologist Sprite Sheet-export_28
   - first:
-      213: -2916622493522653166
-    second: Archaeologist Sprite Sheet_29
+      213: -3924492444804014092
+    second: Archaeologist Sprite Sheet-export_29
   - first:
-      213: -6420758147091369862
-    second: Archaeologist Sprite Sheet_30
+      213: -4705289352291806000
+    second: Archaeologist Sprite Sheet-export_30
   - first:
-      213: 2207094298168128328
-    second: Archaeologist Sprite Sheet_31
+      213: -1625091841267087216
+    second: Archaeologist Sprite Sheet-export_31
   - first:
-      213: -6764038532438472656
-    second: Archaeologist Sprite Sheet_32
+      213: -6392390831164591141
+    second: Archaeologist Sprite Sheet-export_32
   - first:
-      213: -3793469000078103662
-    second: Archaeologist Sprite Sheet_33
+      213: -8792120749463084639
+    second: Archaeologist Sprite Sheet-export_33
   - first:
-      213: -4315727260625752199
-    second: Archaeologist Sprite Sheet_34
+      213: 2764135936420283285
+    second: Archaeologist Sprite Sheet-export_34
   - first:
-      213: 7987586492732366668
-    second: Archaeologist Sprite Sheet_35
+      213: 8909376260254442381
+    second: Archaeologist Sprite Sheet-export_35
   - first:
-      213: -4728935668050721846
-    second: Archaeologist Sprite Sheet_36
+      213: -1799988286705736304
+    second: Archaeologist Sprite Sheet-export_36
   - first:
-      213: 1259369313319047959
-    second: Archaeologist Sprite Sheet_37
+      213: -4824535495336779787
+    second: Archaeologist Sprite Sheet-export_37
   - first:
-      213: -861227411426678685
-    second: Archaeologist Sprite Sheet_38
+      213: -1331355029935084033
+    second: Archaeologist Sprite Sheet-export_38
   - first:
-      213: -6867861324345158401
-    second: Archaeologist Sprite Sheet_39
+      213: -1806703339050063195
+    second: Archaeologist Sprite Sheet-export_39
   - first:
-      213: -6205679336644636275
-    second: Archaeologist Sprite Sheet_40
+      213: -5614854111754567880
+    second: Archaeologist Sprite Sheet-export_40
   - first:
-      213: 7987264356564990505
-    second: Archaeologist Sprite Sheet_41
+      213: -2272090271578412659
+    second: Archaeologist Sprite Sheet-export_41
   - first:
-      213: 7092059973213766406
-    second: Archaeologist Sprite Sheet_42
+      213: -478606735154447296
+    second: Archaeologist Sprite Sheet-export_42
   - first:
-      213: 5077143162810808880
-    second: Archaeologist Sprite Sheet_43
+      213: -8841963288670546748
+    second: Archaeologist Sprite Sheet-export_43
   - first:
-      213: 5876541393836655888
-    second: Archaeologist Sprite Sheet_44
+      213: -8436024176592985225
+    second: Archaeologist Sprite Sheet-export_44
+  - first:
+      213: -364704521362377397
+    second: Archaeologist Sprite Sheet-export_45
+  - first:
+      213: -285775968333744985
+    second: Archaeologist Sprite Sheet-export_46
+  - first:
+      213: 8326336129289699873
+    second: Archaeologist Sprite Sheet-export_47
+  - first:
+      213: 5856425858184790426
+    second: Archaeologist Sprite Sheet-export_48
+  - first:
+      213: 7759419906425428060
+    second: Archaeologist Sprite Sheet-export_49
+  - first:
+      213: -122605283056569152
+    second: Archaeologist Sprite Sheet-export_50
+  - first:
+      213: -5177499917789240192
+    second: Archaeologist Sprite Sheet-export_51
+  - first:
+      213: -6110811049657481793
+    second: Archaeologist Sprite Sheet-export_52
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -248,20 +272,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_0
       rect:
         serializedVersion: 2
-        x: 22
-        y: 191
-        width: 18
-        height: 24
+        x: 0
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b2c6fe4f235eedd0800000000000000
-      internalID: -2454933284216978766
+      spriteID: a4a92589199c69042a754e5e07568b7c
+      internalID: -212999199
       vertices: []
       indices: 
       edges: []
@@ -270,20 +294,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_1
       rect:
         serializedVersion: 2
-        x: 86
-        y: 191
-        width: 18
-        height: 24
+        x: 64
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 62e548834e0dccdf0800000000000000
-      internalID: -158522208245490138
+      spriteID: 04c4943f9e6c26d42bb04b20c7f9be64
+      internalID: 933576071
       vertices: []
       indices: 
       edges: []
@@ -292,20 +316,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_2
       rect:
         serializedVersion: 2
-        x: 150
-        y: 191
-        width: 18
-        height: 24
+        x: 128
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f4fa6a7f88c07c70800000000000000
-      internalID: 8966887376654365937
+      spriteID: 427ecfc89de3ac74ebc36e685ff1a5be
+      internalID: -923379234
       vertices: []
       indices: 
       edges: []
@@ -314,20 +338,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_3
       rect:
         serializedVersion: 2
-        x: 214
-        y: 191
-        width: 18
-        height: 24
+        x: 192
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d44ae746bbc6e13d0800000000000000
-      internalID: -3234027930304732083
+      spriteID: 751a5e6b67eb2c64888ac35a2f7d4b47
+      internalID: -1169502641
       vertices: []
       indices: 
       edges: []
@@ -336,20 +360,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_4
       rect:
         serializedVersion: 2
-        x: 278
-        y: 191
-        width: 18
-        height: 24
+        x: 256
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2cf6ce5872218e660800000000000000
-      internalID: 7415196747425411010
+      spriteID: 35bb8f9e3b765dc4d87588522854bc68
+      internalID: -811026841
       vertices: []
       indices: 
       edges: []
@@ -358,20 +382,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_5
       rect:
         serializedVersion: 2
-        x: 342
-        y: 191
-        width: 18
-        height: 24
+        x: 320
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2b8a0b63e1f12fcd0800000000000000
-      internalID: -2525922226374399822
+      spriteID: 2e0f217c3d1dca14c8d9e3f83dc73d2f
+      internalID: 282238358
       vertices: []
       indices: 
       edges: []
@@ -380,20 +404,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_6
       rect:
         serializedVersion: 2
-        x: 406
-        y: 191
-        width: 18
-        height: 24
+        x: 384
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d9e2937550ac45690800000000000000
-      internalID: -7614238945689653603
+      spriteID: 36f7fdd27361dca498f5cf50fbd20b5b
+      internalID: -1082001126
       vertices: []
       indices: 
       edges: []
@@ -402,20 +426,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_7
       rect:
         serializedVersion: 2
-        x: 470
-        y: 191
-        width: 18
-        height: 24
+        x: 448
+        y: 224
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c3364bea9de86b030800000000000000
-      internalID: 3510150025171985212
+      spriteID: 4e66a3a8b8102b2428ee3f276b34816a
+      internalID: -528774293
       vertices: []
       indices: 
       edges: []
@@ -424,20 +448,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_8
       rect:
         serializedVersion: 2
-        x: 23
-        y: 159
-        width: 17
-        height: 24
+        x: 0
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 65d88731df6369e10800000000000000
-      internalID: 2204009528225729878
+      spriteID: 9e67e067c426dfe4e8dc37f944053deb
+      internalID: 37340683
       vertices: []
       indices: 
       edges: []
@@ -446,20 +470,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_9
       rect:
         serializedVersion: 2
-        x: 87
-        y: 162
-        width: 16
-        height: 22
+        x: 64
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: af0d947aef71f5f10800000000000000
-      internalID: 2260551920459043066
+      spriteID: 284a98e058d5258488db8b1513f1f92a
+      internalID: -485702034
       vertices: []
       indices: 
       edges: []
@@ -468,20 +492,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_10
       rect:
         serializedVersion: 2
-        x: 151
-        y: 164
-        width: 16
-        height: 22
+        x: 128
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1f8347482babcd6b0800000000000000
-      internalID: -5270132188041168655
+      spriteID: 885e29b1171013249883b1fead7d4b81
+      internalID: -689985402
       vertices: []
       indices: 
       edges: []
@@ -490,20 +514,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_11
       rect:
         serializedVersion: 2
-        x: 215
-        y: 162
-        width: 16
-        height: 23
+        x: 192
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: db53f003953041600800000000000000
-      internalID: 437978745355056573
+      spriteID: d1e599db1b52348429a0d9e9a85fb28d
+      internalID: -1216209800
       vertices: []
       indices: 
       edges: []
@@ -512,20 +536,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_12
       rect:
         serializedVersion: 2
-        x: 279
-        y: 159
-        width: 17
-        height: 24
+        x: 256
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0b6284491d2ecd820800000000000000
-      internalID: 2944477646157260464
+      spriteID: 0c1c54d1d5777fb44ae89c8f64c2515b
+      internalID: -742055681
       vertices: []
       indices: 
       edges: []
@@ -534,20 +558,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_13
       rect:
         serializedVersion: 2
-        x: 343
-        y: 162
-        width: 19
-        height: 22
+        x: 320
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c3b6b2f1db000deb0800000000000000
-      internalID: -4697253599075669188
+      spriteID: 0dd4e9c80510a5741b770f9a1c223fa4
+      internalID: -1298982404
       vertices: []
       indices: 
       edges: []
@@ -556,20 +580,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_14
       rect:
         serializedVersion: 2
-        x: 407
-        y: 163
-        width: 19
-        height: 23
+        x: 384
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4fc0ae2942163b400800000000000000
-      internalID: 338721206694448372
+      spriteID: 8d8a83670cf4db845bce1b811a9f850c
+      internalID: -1621242456
       vertices: []
       indices: 
       edges: []
@@ -578,20 +602,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_15
       rect:
         serializedVersion: 2
-        x: 471
-        y: 162
-        width: 19
-        height: 23
+        x: 448
+        y: 192
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 57721842919e51530800000000000000
-      internalID: 3825219752717002613
+      spriteID: 1c00a38f67afae746881ab9c158579d5
+      internalID: 616184436
       vertices: []
       indices: 
       edges: []
@@ -600,20 +624,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_16
       rect:
         serializedVersion: 2
-        x: 22
-        y: 127
-        width: 18
-        height: 24
+        x: 0
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4b1dfa9d68d343730800000000000000
-      internalID: 3977872020262080948
+      spriteID: cc0c578e863a0644eba04a42af10876a
+      internalID: -914604888
       vertices: []
       indices: 
       edges: []
@@ -622,20 +646,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_17
       rect:
         serializedVersion: 2
-        x: 84
-        y: 129
-        width: 24
-        height: 19
+        x: 64
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9cd96395290b61250800000000000000
-      internalID: 5915109303206190537
+      spriteID: 1b5375e0b88bd1f4daaea1cd0242a2dc
+      internalID: -874807017
       vertices: []
       indices: 
       edges: []
@@ -644,20 +668,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_18
       rect:
         serializedVersion: 2
-        x: 148
-        y: 128
-        width: 24
-        height: 19
+        x: 128
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: f66a6196685a82bb0800000000000000
-      internalID: -4960532992841308561
+      spriteID: 5029b8a27ea56194f91cdeeb189220ef
+      internalID: -15950148
       vertices: []
       indices: 
       edges: []
@@ -666,20 +690,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_19
       rect:
         serializedVersion: 2
-        x: 211
-        y: 127
-        width: 25
-        height: 17
+        x: 192
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 22eb0c7238ef0e050800000000000000
-      internalID: 5827937757078535714
+      spriteID: 30257d69d141a174b84b005fce8f81cb
+      internalID: -444004151
       vertices: []
       indices: 
       edges: []
@@ -688,20 +712,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_20
       rect:
         serializedVersion: 2
-        x: 277
-        y: 127
-        width: 23
-        height: 18
+        x: 256
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 84daf284926541650800000000000000
-      internalID: 6202677322100747592
+      spriteID: 1b11dec0b1581f74aa82b5fdd26ea6ac
+      internalID: -1934970215
       vertices: []
       indices: 
       edges: []
@@ -710,20 +734,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_21
       rect:
         serializedVersion: 2
-        x: 342
-        y: 127
-        width: 18
-        height: 21
+        x: 320
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa0bd419476a06610800000000000000
-      internalID: 1612471686182842538
+      spriteID: 7b6b48074891beb46911e29afc299f52
+      internalID: 1597496670
       vertices: []
       indices: 
       edges: []
@@ -732,20 +756,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_22
       rect:
         serializedVersion: 2
-        x: 406
-        y: 127
-        width: 18
-        height: 24
+        x: 384
+        y: 160
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4484e412c55f95640800000000000000
-      internalID: 5069352631626778692
+      spriteID: 3402df1e549c3c0498518878997e95e8
+      internalID: 220581390
       vertices: []
       indices: 
       edges: []
@@ -754,20 +778,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_23
       rect:
         serializedVersion: 2
-        x: 9
-        y: 95
-        width: 29
-        height: 29
+        x: 0
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e9fa55f416981af00800000000000000
-      internalID: 1126332432855183262
+      spriteID: 14e9870122c1bb54b80583977e4e2569
+      internalID: 49625839
       vertices: []
       indices: 
       edges: []
@@ -776,20 +800,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_24
       rect:
         serializedVersion: 2
-        x: 85
-        y: 95
-        width: 34
-        height: 22
+        x: 64
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 67d08533b077ef220800000000000000
-      internalID: 2521583731363810678
+      spriteID: 69a7ec5d90c89a54883627788b3b3f2d
+      internalID: 533649535
       vertices: []
       indices: 
       edges: []
@@ -798,20 +822,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_25
       rect:
         serializedVersion: 2
-        x: 148
-        y: 95
-        width: 39
-        height: 23
+        x: 128
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 963ca3bfde5876350800000000000000
-      internalID: 6009919484917891945
+      spriteID: 088c168c1780c2144b76eaa41c21d216
+      internalID: -169241804
       vertices: []
       indices: 
       edges: []
@@ -820,20 +844,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_26
       rect:
         serializedVersion: 2
-        x: 214
-        y: 95
-        width: 26
-        height: 24
+        x: 192
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5cf8d9a5177e32980800000000000000
-      internalID: -8564747592290955323
+      spriteID: 86e8580a1c0394f4fa0282fa3ed45f23
+      internalID: 1434745073
       vertices: []
       indices: 
       edges: []
@@ -842,20 +866,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_27
       rect:
         serializedVersion: 2
-        x: 278
-        y: 95
-        width: 20
-        height: 24
+        x: 256
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 471d91611b8a67cd0800000000000000
-      internalID: -2560673859580079756
+      spriteID: ee1eb170beb5076458afffd04b7deb1d
+      internalID: -1677640808
       vertices: []
       indices: 
       edges: []
@@ -864,20 +888,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_28
       rect:
         serializedVersion: 2
-        x: 342
-        y: 95
-        width: 17
-        height: 24
+        x: 320
+        y: 128
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 31a2175d5de893cf0800000000000000
-      internalID: -272029253419062765
+      spriteID: cd5736b7437b1fb4fa04328a15672c95
+      internalID: 1493160570
       vertices: []
       indices: 
       edges: []
@@ -886,20 +910,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_29
       rect:
         serializedVersion: 2
-        x: 10
-        y: 63
-        width: 29
-        height: 29
+        x: 0
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2101ba98b431687d0800000000000000
-      internalID: -2916622493522653166
+      spriteID: 3e7fd571da904a9438a1a4c65fde40fb
+      internalID: 640090072
       vertices: []
       indices: 
       edges: []
@@ -908,20 +932,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_30
       rect:
         serializedVersion: 2
-        x: 86
-        y: 63
-        width: 40
-        height: 23
+        x: 64
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: a707ceddb72e4e6a0800000000000000
-      internalID: -6420758147091369862
+      spriteID: 3962b2a5417d8cf488870afd99e3a161
+      internalID: 1853523290
       vertices: []
       indices: 
       edges: []
@@ -930,20 +954,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_31
       rect:
         serializedVersion: 2
-        x: 147
-        y: 63
-        width: 84
-        height: 24
+        x: 128
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 843f91c029c21ae10800000000000000
-      internalID: 2207094298168128328
+      spriteID: a6646bb01be18d4428dfbe401eb9c27f
+      internalID: 459531600
       vertices: []
       indices: 
       edges: []
@@ -952,20 +976,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_32
       rect:
         serializedVersion: 2
-        x: 267
-        y: 63
-        width: 29
-        height: 29
+        x: 192
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03843facace4122a0800000000000000
-      internalID: -6764038532438472656
+      spriteID: 881e913d67935d342ae706c2600d45b4
+      internalID: -177092782
       vertices: []
       indices: 
       edges: []
@@ -974,20 +998,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_33
       rect:
         serializedVersion: 2
-        x: 341
-        y: 63
-        width: 23
-        height: 30
+        x: 256
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 29b63e70b04ea5bc0800000000000000
-      internalID: -3793469000078103662
+      spriteID: 26cc7d07ec1617d4d8c4cf61b13a1fa2
+      internalID: 1702370958
       vertices: []
       indices: 
       edges: []
@@ -996,20 +1020,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_34
       rect:
         serializedVersion: 2
-        x: 408
-        y: 63
-        width: 24
-        height: 24
+        x: 320
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 97faee21ce47b14c0800000000000000
-      internalID: -4315727260625752199
+      spriteID: f88650cf179384442b6940bd4eabd2f6
+      internalID: -505708100
       vertices: []
       indices: 
       edges: []
@@ -1018,20 +1042,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_35
       rect:
         serializedVersion: 2
-        x: 471
-        y: 63
-        width: 17
-        height: 24
+        x: 384
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c4f5508589b99de60800000000000000
-      internalID: 7987586492732366668
+      spriteID: b7a93da704ff6754c956b2c1d5d8c617
+      internalID: 1907805438
       vertices: []
       indices: 
       edges: []
@@ -1040,20 +1064,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_36
       rect:
         serializedVersion: 2
-        x: 23
-        y: 31
-        width: 20
-        height: 24
+        x: 448
+        y: 96
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ac3892c90127f5eb0800000000000000
-      internalID: -4728935668050721846
+      spriteID: 9cf6a978a05222b41b011e603f8800e9
+      internalID: -1818800023
       vertices: []
       indices: 
       edges: []
@@ -1062,20 +1086,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_37
       rect:
         serializedVersion: 2
-        x: 86
-        y: 31
-        width: 24
-        height: 24
+        x: 0
+        y: 64
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 713d861d7bd2a7110800000000000000
-      internalID: 1259369313319047959
+      spriteID: c8c78be5bf98e224e9678fb56b9a90d9
+      internalID: 1072687703
       vertices: []
       indices: 
       edges: []
@@ -1084,20 +1108,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_38
       rect:
         serializedVersion: 2
-        x: 151
-        y: 31
-        width: 22
-        height: 24
+        x: 64
+        y: 64
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 36865177b3e4c04f0800000000000000
-      internalID: -861227411426678685
+      spriteID: aff8683d91a60974b8dafa53ea9ae38c
+      internalID: 396062714
       vertices: []
       indices: 
       edges: []
@@ -1106,20 +1130,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_39
       rect:
         serializedVersion: 2
-        x: 215
-        y: 31
-        width: 24
-        height: 26
+        x: 128
+        y: 64
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ff453c3538470b0a0800000000000000
-      internalID: -6867861324345158401
+      spriteID: 8ea933a0ac285dd45a144e9e1db2f46b
+      internalID: 406725858
       vertices: []
       indices: 
       edges: []
@@ -1128,20 +1152,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_40
       rect:
         serializedVersion: 2
-        x: 22
-        y: 0
-        width: 18
-        height: 23
+        x: 192
+        y: 64
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: d81905db58ff0e9a0800000000000000
-      internalID: -6205679336644636275
+      spriteID: a1f4278983915b946bb16ea32a0a6750
+      internalID: -1760405146
       vertices: []
       indices: 
       edges: []
@@ -1150,20 +1174,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_41
       rect:
         serializedVersion: 2
-        x: 86
-        y: 0
-        width: 23
-        height: 19
+        x: 0
+        y: 32
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 92af13c2d9678de60800000000000000
-      internalID: 7987264356564990505
+      spriteID: 00873f3fefc9f4c418b2d4cb53619ebe
+      internalID: -993088626
       vertices: []
       indices: 
       edges: []
@@ -1172,20 +1196,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_42
       rect:
         serializedVersion: 2
-        x: 152
-        y: 0
-        width: 27
-        height: 12
+        x: 64
+        y: 32
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6034c2568fe0c6260800000000000000
-      internalID: 7092059973213766406
+      spriteID: 2d3587309a1bc6b4d8e948e62e360e09
+      internalID: 261454784
       vertices: []
       indices: 
       edges: []
@@ -1194,20 +1218,20 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_43
       rect:
         serializedVersion: 2
-        x: 216
-        y: 0
-        width: 27
-        height: 13
+        x: 128
+        y: 32
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 03a34258ec2a57640800000000000000
-      internalID: 5077143162810808880
+      spriteID: 9b3fa81a02a192748b6314f6eaec1097
+      internalID: 1200299211
       vertices: []
       indices: 
       edges: []
@@ -1216,20 +1240,218 @@ TextureImporter:
       name: Archaeologist Sprite Sheet_44
       rect:
         serializedVersion: 2
-        x: 280
-        y: 0
-        width: 27
-        height: 12
+        x: 192
+        y: 32
+        width: 64
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 015438f234bad8150800000000000000
-      internalID: 5876541393836655888
+      spriteID: f8ece616db115b54b8736bb2bdfa2bde
+      internalID: 1074282066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 32
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef2c296975407c46939dbab8deeed12
+      internalID: -1864677510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310b69ac53739a14ea783cea1a01df06
+      internalID: 1219976645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f75250fed369751439c17fb2fc2811b3
+      internalID: -326490130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d4bea50803b9b0458f4a6e984891219
+      internalID: 1430105716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c944074c382d52b44bde47c566feb38c
+      internalID: 1507152717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb88b84a0dffa6542bfdc88645fde127
+      internalID: 240265426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575a046c39d975a4aa5d09f77de2df64
+      internalID: -1139100601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_52
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3560a2082dee6840b62d8417762029d
+      internalID: 152812621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archaeologist Sprite Sheet_53
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eabeeb073da6e94eae5ef60489b554a
+      internalID: 1884473096
       vertices: []
       indices: 
       edges: []
@@ -1238,7 +1460,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c6b6f8ab01e1a7b40b37541d284c3436
     internalID: 0
     vertices: []
     indices: 
@@ -1246,53 +1468,64 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Archaeologist Sprite Sheet_0: -2454933284216978766
-      Archaeologist Sprite Sheet_1: -158522208245490138
-      Archaeologist Sprite Sheet_10: -5270132188041168655
-      Archaeologist Sprite Sheet_11: 437978745355056573
-      Archaeologist Sprite Sheet_12: 2944477646157260464
-      Archaeologist Sprite Sheet_13: -4697253599075669188
-      Archaeologist Sprite Sheet_14: 338721206694448372
-      Archaeologist Sprite Sheet_15: 3825219752717002613
-      Archaeologist Sprite Sheet_16: 3977872020262080948
-      Archaeologist Sprite Sheet_17: 5915109303206190537
-      Archaeologist Sprite Sheet_18: -4960532992841308561
-      Archaeologist Sprite Sheet_19: 5827937757078535714
-      Archaeologist Sprite Sheet_2: 8966887376654365937
-      Archaeologist Sprite Sheet_20: 6202677322100747592
-      Archaeologist Sprite Sheet_21: 1612471686182842538
-      Archaeologist Sprite Sheet_22: 5069352631626778692
-      Archaeologist Sprite Sheet_23: 1126332432855183262
-      Archaeologist Sprite Sheet_24: 2521583731363810678
-      Archaeologist Sprite Sheet_25: 6009919484917891945
-      Archaeologist Sprite Sheet_26: -8564747592290955323
-      Archaeologist Sprite Sheet_27: -2560673859580079756
-      Archaeologist Sprite Sheet_28: -272029253419062765
-      Archaeologist Sprite Sheet_29: -2916622493522653166
-      Archaeologist Sprite Sheet_3: -3234027930304732083
-      Archaeologist Sprite Sheet_30: -6420758147091369862
-      Archaeologist Sprite Sheet_31: 2207094298168128328
-      Archaeologist Sprite Sheet_32: -6764038532438472656
-      Archaeologist Sprite Sheet_33: -3793469000078103662
-      Archaeologist Sprite Sheet_34: -4315727260625752199
-      Archaeologist Sprite Sheet_35: 7987586492732366668
-      Archaeologist Sprite Sheet_36: -4728935668050721846
-      Archaeologist Sprite Sheet_37: 1259369313319047959
-      Archaeologist Sprite Sheet_38: -861227411426678685
-      Archaeologist Sprite Sheet_39: -6867861324345158401
-      Archaeologist Sprite Sheet_4: 7415196747425411010
-      Archaeologist Sprite Sheet_40: -6205679336644636275
-      Archaeologist Sprite Sheet_41: 7987264356564990505
-      Archaeologist Sprite Sheet_42: 7092059973213766406
-      Archaeologist Sprite Sheet_43: 5077143162810808880
-      Archaeologist Sprite Sheet_44: 5876541393836655888
-      Archaeologist Sprite Sheet_5: -2525922226374399822
-      Archaeologist Sprite Sheet_6: -7614238945689653603
-      Archaeologist Sprite Sheet_7: 3510150025171985212
-      Archaeologist Sprite Sheet_8: 2204009528225729878
-      Archaeologist Sprite Sheet_9: 2260551920459043066
+      Archaeologist Sprite Sheet_0: -212999199
+      Archaeologist Sprite Sheet_1: 933576071
+      Archaeologist Sprite Sheet_10: -689985402
+      Archaeologist Sprite Sheet_11: -1216209800
+      Archaeologist Sprite Sheet_12: -742055681
+      Archaeologist Sprite Sheet_13: -1298982404
+      Archaeologist Sprite Sheet_14: -1621242456
+      Archaeologist Sprite Sheet_15: 616184436
+      Archaeologist Sprite Sheet_16: -914604888
+      Archaeologist Sprite Sheet_17: -874807017
+      Archaeologist Sprite Sheet_18: -15950148
+      Archaeologist Sprite Sheet_19: -444004151
+      Archaeologist Sprite Sheet_2: -923379234
+      Archaeologist Sprite Sheet_20: -1934970215
+      Archaeologist Sprite Sheet_21: 1597496670
+      Archaeologist Sprite Sheet_22: 220581390
+      Archaeologist Sprite Sheet_23: 49625839
+      Archaeologist Sprite Sheet_24: 533649535
+      Archaeologist Sprite Sheet_25: -169241804
+      Archaeologist Sprite Sheet_26: 1434745073
+      Archaeologist Sprite Sheet_27: -1677640808
+      Archaeologist Sprite Sheet_28: 1493160570
+      Archaeologist Sprite Sheet_29: 640090072
+      Archaeologist Sprite Sheet_3: -1169502641
+      Archaeologist Sprite Sheet_30: 1853523290
+      Archaeologist Sprite Sheet_31: 459531600
+      Archaeologist Sprite Sheet_32: -177092782
+      Archaeologist Sprite Sheet_33: 1702370958
+      Archaeologist Sprite Sheet_34: -505708100
+      Archaeologist Sprite Sheet_35: 1907805438
+      Archaeologist Sprite Sheet_36: -1818800023
+      Archaeologist Sprite Sheet_37: 1072687703
+      Archaeologist Sprite Sheet_38: 396062714
+      Archaeologist Sprite Sheet_39: 406725858
+      Archaeologist Sprite Sheet_4: -811026841
+      Archaeologist Sprite Sheet_40: -1760405146
+      Archaeologist Sprite Sheet_41: -993088626
+      Archaeologist Sprite Sheet_42: 261454784
+      Archaeologist Sprite Sheet_43: 1200299211
+      Archaeologist Sprite Sheet_44: 1074282066
+      Archaeologist Sprite Sheet_45: -1864677510
+      Archaeologist Sprite Sheet_46: 1219976645
+      Archaeologist Sprite Sheet_47: -326490130
+      Archaeologist Sprite Sheet_48: 1430105716
+      Archaeologist Sprite Sheet_49: 1507152717
+      Archaeologist Sprite Sheet_5: 282238358
+      Archaeologist Sprite Sheet_50: 240265426
+      Archaeologist Sprite Sheet_51: -1139100601
+      Archaeologist Sprite Sheet_52: 152812621
+      Archaeologist Sprite Sheet_53: 1884473096
+      Archaeologist Sprite Sheet_6: -1082001126
+      Archaeologist Sprite Sheet_7: -528774293
+      Archaeologist Sprite Sheet_8: 37340683
+      Archaeologist Sprite Sheet_9: -485702034
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
