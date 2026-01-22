@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: Cliff_Tile_5
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 1232520175, guid: 28c7351f0697c3946820e10fc666af1b, type: 3}
+  m_Sprite: {fileID: 402543958, guid: 6e81edcd1810d8b4182691964e9ffa45, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
