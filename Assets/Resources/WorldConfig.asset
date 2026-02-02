@@ -14,9 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldConfig
   grassTile: {fileID: 11400000, guid: 6155f8b3dd1b1f840be5f3173c66f5c0, type: 2}
   waterTile: {fileID: 11400000, guid: a4f0f9c7a7322ec45bd3b8da50e583f6, type: 2}
+  coastByMask:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: d51113081cfe022469b73989dec62699, type: 2}
+  - {fileID: 11400000, guid: 244531ef0e5f57b4a8c1c55c630b69f7, type: 2}
+  - {fileID: 11400000, guid: 33bf0ee0f4caadf4997732bc044c5889, type: 2}
+  - {fileID: 11400000, guid: 4da30d1c40fb6814da6d45bedd50a562, type: 2}
+  - {fileID: 11400000, guid: 96066f6ccd0d5684792911ec9bed8aeb, type: 2}
+  - {fileID: 11400000, guid: b4735f9f0e04c4146b0e315f6ea8a602, type: 2}
+  - {fileID: 11400000, guid: cbbaeb6339c10e44cbff1c6357acc650, type: 2}
+  - {fileID: 11400000, guid: 0e5cc68062d2d9c4791cad76feefba26, type: 2}
+  - {fileID: 11400000, guid: 2f2a01a4ee8a3c344888e7351ffa3515, type: 2}
+  - {fileID: 11400000, guid: 5423b21de20e7044d90435c5ec9a1bdd, type: 2}
+  - {fileID: 11400000, guid: c0deeb09c67a77e4eb53e4e7e3458a15, type: 2}
+  - {fileID: 11400000, guid: a77dfcbbe5d8aec45984ed720e7061f2, type: 2}
+  - {fileID: 11400000, guid: 0c603020f0b0bc249b59184946e2da63, type: 2}
+  - {fileID: 11400000, guid: 80793ce6989aa16439d8220fff67116b, type: 2}
+  - {fileID: 0}
+  waterDecorTiles:
+  - {fileID: 11400000, guid: 4ad76db72902cbf4bb7cf1119191ef68, type: 2}
+  - {fileID: 11400000, guid: 4a6002c7fe1650d49a6972dde47a3937, type: 2}
+  - {fileID: 11400000, guid: d8123d1c4b8609f459e4008bb9be5544, type: 2}
+  waterDecorChance: 0.06
+  waterDecorSeed: 1337
   zoom: 14
   stepMeters: 10
   chunkSize: 16
   activeRadius: 1
-  startLat: 45.32386368823151
-  startLon: 14.440611625005369
+  startLat: 45.3255356050254
+  startLon: 14.441818020394111
+  landDecorTiles:
+  - {fileID: 11400000, guid: f09102a21a9c74c4b93c475b7672d2e6, type: 2}
+  - {fileID: 11400000, guid: df9b0218b2dfb8c47bea66ccb3ac104e, type: 2}
+  - {fileID: 11400000, guid: b12813ae3d336d149aea9ba0c326d9e9, type: 2}
+  landDecorChance: 0.08
+  landDecorSeed: 4242

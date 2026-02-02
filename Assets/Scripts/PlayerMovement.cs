@@ -25,6 +25,8 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (!Application.isPlaying) return;
+
         inputDir = moveAction.ReadValue<Vector2>();
         movement = inputDir;
 
