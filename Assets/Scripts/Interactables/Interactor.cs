@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Tilemaps;
+using Digging;
 
 public class ChestInteractor : MonoBehaviour
 {
@@ -7,6 +8,9 @@ public class ChestInteractor : MonoBehaviour
     public PlayerMovement playerMovement;
     public ExclamationMarkerController marker;
     public Tilemap interactableTilemap;
+
+    [Header("UI")]
+    public ExcavationUIController excavationUI;
 
     private void OnEnable()
     {
@@ -22,13 +26,16 @@ public class ChestInteractor : MonoBehaviour
 
     private void OnInteract()
     {
-        if (marker == null || interactableTilemap == null) return;
 
+
+        if (marker == null || interactableTilemap == null || excavationUI == null) return;
         if (!marker.HasTarget) return;
 
-        Vector3Int cell = marker.TargetCell;
-        Vector3 world = interactableTilemap.GetCellCenterWorld(cell);
 
-        Debug.Log($"INTERACT! Chest at cell={cell}, world={world}");
+
+        Vector3Int cell = marker.TargetCell;
+
+        // Ovdje možeš provjeriti je li to baš “dirt/sand” tile
+        excavationUI.Open(interactableTilemap, cell);
     }
 }

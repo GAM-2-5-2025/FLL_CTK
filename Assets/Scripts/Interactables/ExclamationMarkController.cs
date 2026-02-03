@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿using System.Linq;
+using UnityEngine;
 using UnityEngine.Tilemaps;
 
 public class ExclamationMarkerController : MonoBehaviour
@@ -6,7 +7,8 @@ public class ExclamationMarkerController : MonoBehaviour
     [Header("Refs")]
     public Transform player;
     public Tilemap interactableTilemap;
-    public TileBase chestTile;
+    public TileBase[] diggableTiles;
+
 
     [Header("Detection")]
     public float showRadiusTiles = 3.0f;
@@ -35,7 +37,7 @@ public class ExclamationMarkerController : MonoBehaviour
 
     private void Update()
     {
-        if (player == null || interactableTilemap == null || chestTile == null || spriteRenderer == null)
+        if (player == null || interactableTilemap == null || diggableTiles == null || spriteRenderer == null)
         {
             _hasTarget = false;
             SetVisible(false);
@@ -58,7 +60,7 @@ public class ExclamationMarkerController : MonoBehaviour
 
                 Vector3Int c = new Vector3Int(playerCell.x + dx, playerCell.y + dy, 0);
 
-                if (interactableTilemap.GetTile(c) != chestTile) continue;
+                if (!diggableTiles.Contains(interactableTilemap.GetTile(c))) continue;
 
                 Vector3 worldCenter = interactableTilemap.GetCellCenterWorld(c);
                 float distSq = (worldCenter - player.position).sqrMagnitude;

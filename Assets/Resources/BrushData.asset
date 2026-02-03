@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 928c0306359b555488302403597aa8db, type: 3}
+  m_Name: BrushData
+  m_EditorClassIdentifier: Assembly-CSharp::Digging.ToolData
+  displayName: Brush
+  mode: 0
+  isBrush: 1
+  brushRadiusPx: 4
+  ticksPerSecond: 25
+  removeHardness: 0.8
+  addDepth: 1
+  canReveal: 0
