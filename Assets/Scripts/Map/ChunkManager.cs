@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
@@ -8,11 +9,14 @@ public class ChunkManager : MonoBehaviour
     [Header("References")]
     public WorldConfig config;
 
-    [Tooltip("Terrain overlay (NO offset): land/water + variants")]
-    public Tilemap terrainTilemap;
+    [Tooltip("OPTIONAL: base placeholder (default land/water). Can be null.")]
+    public Tilemap baseTilemap;
 
-    [Tooltip("Coast overlay (OFFSET 0.5,0.5): marching-squares 16-mask tiles")]
-    public Tilemap coastTilemap;
+    [Tooltip("GROUND: final land/water + variants (normal tile grid).")]
+    public Tilemap groundTerrainTilemap;
+
+    [Tooltip("GROUND: coast overlay (vertex grid, offset 0.5/0.5).")]
+    public Tilemap groundCoastTilemap;
 
     public LandMaskProvider landMask;
     public Transform player;
@@ -30,6 +34,14 @@ public class ChunkManager : MonoBehaviour
     [Range(0, 255)]
     public int landThreshold = 128;
 
+    // Events for other systems
+    public event Action<ChunkCoord, long, long, Dictionary<(int, int), byte[]>> ChunkBuilt;
+    public event Action<ChunkCoord> ChunkUnloaded;
+    public event Action<int, int> Recentred; // delta in LOCAL tile units to apply to spawned world objects/tiles
+
+    public long DrawOriginGlobalX => drawOriginGlobalX;
+    public long DrawOriginGlobalY => drawOriginGlobalY;
+
     private long globalUnityOriginX = 0;
     private long globalUnityOriginY = 0;
 
@@ -40,8 +52,12 @@ public class ChunkManager : MonoBehaviour
     private bool hasCenter = false;
 
     private readonly HashSet<ChunkCoord> neededNow = new();
-    private readonly Dictionary<ChunkCoord, TileBase[]> chunkTerrain = new();
-    private readonly Dictionary<ChunkCoord, TileBase[]> chunkCoast = new(); // (size+1)^2
+
+    // cached chunk tile blocks
+    private readonly Dictionary<ChunkCoord, TileBase[]> chunkBase = new();    // optional
+    private readonly Dictionary<ChunkCoord, TileBase[]> chunkGround = new();  // size*size
+    private readonly Dictionary<ChunkCoord, TileBase[]> chunkCoast = new();   // (size+1)*(size+1)
+
     private readonly HashSet<ChunkCoord> loading = new();
     private readonly Queue<ChunkCoord> queue = new();
 
@@ -51,7 +67,7 @@ public class ChunkManager : MonoBehaviour
 
     private void Start()
     {
-        if (config == null || terrainTilemap == null || coastTilemap == null || landMask == null || player == null) return;
+        if (config == null || groundTerrainTilemap == null || groundCoastTilemap == null || landMask == null || player == null) return;
 
         StartCoroutine(LoaderLoop());
 
@@ -80,11 +96,16 @@ public class ChunkManager : MonoBehaviour
     [ContextMenu("Hard Reset Streaming")]
     public void HardResetAndRebuild()
     {
-        if (terrainTilemap != null) terrainTilemap.ClearAllTiles();
-        if (coastTilemap != null) coastTilemap.ClearAllTiles();
+        baseTilemap?.ClearAllTiles();
+        groundTerrainTilemap?.ClearAllTiles();
+        groundCoastTilemap?.ClearAllTiles();
+
+        foreach (var cc in chunkGround.Keys)
+            ChunkUnloaded?.Invoke(cc);
 
         neededNow.Clear();
-        chunkTerrain.Clear();
+        chunkBase.Clear();
+        chunkGround.Clear();
         chunkCoast.Clear();
         loading.Clear();
         queue.Clear();
@@ -95,7 +116,7 @@ public class ChunkManager : MonoBehaviour
 
     private void Update()
     {
-        if (config == null || player == null || terrainTilemap == null || coastTilemap == null || landMask == null) return;
+        if (config == null || player == null || groundTerrainTilemap == null || groundCoastTilemap == null || landMask == null) return;
 
         int localTileX = LocalTileFromWorldPos(player.position.x);
         int localTileY = LocalTileFromWorldPos(player.position.y);
@@ -113,6 +134,10 @@ public class ChunkManager : MonoBehaviour
                 player.position -= new Vector3(localTileX * unityUnitsPerTile, localTileY * unityUnitsPerTile, 0f);
 
                 RedrawAllLoadedChunks();
+
+                // everyone else (interactable tiles, markers) must shift too
+                Recentred?.Invoke(-localTileX, -localTileY);
+
                 ForceRecomputeFromPlayer();
                 return;
             }
@@ -155,14 +180,17 @@ public class ChunkManager : MonoBehaviour
                 neededNow.Add(new ChunkCoord(centerChunk.cx + dx, centerChunk.cy + dy));
 
         var toRemove = new List<ChunkCoord>();
-        foreach (var kv in chunkTerrain)
+        foreach (var kv in chunkGround)
             if (!neededNow.Contains(kv.Key))
                 toRemove.Add(kv.Key);
 
         foreach (var cc in toRemove)
         {
             ClearChunkLocal(cc);
-            chunkTerrain.Remove(cc);
+            ChunkUnloaded?.Invoke(cc);
+
+            chunkBase.Remove(cc);
+            chunkGround.Remove(cc);
             chunkCoast.Remove(cc);
             loading.Remove(cc);
         }
@@ -171,7 +199,7 @@ public class ChunkManager : MonoBehaviour
 
         foreach (var cc in neededNow)
         {
-            if (chunkTerrain.ContainsKey(cc) || loading.Contains(cc))
+            if (chunkGround.ContainsKey(cc) || loading.Contains(cc))
                 continue;
 
             loading.Add(cc);
@@ -179,13 +207,16 @@ public class ChunkManager : MonoBehaviour
 
             int size = config.chunkSize;
 
-            var phTerrain = MakeSolidBlock(size, config.waterTile);
+            // placeholders: base can be water, ground empty (or water), coast empty
+            var phBase = baseTilemap != null ? MakeSolidBlock(size, config.waterTile) : null;
+            var phGround = MakeSolidBlock(size, config.waterTile);
             var phCoast = new TileBase[(size + 1) * (size + 1)];
 
-            chunkTerrain[cc] = phTerrain;
+            if (phBase != null) chunkBase[cc] = phBase;
+            chunkGround[cc] = phGround;
             chunkCoast[cc] = phCoast;
 
-            DrawChunkLocal(cc, phTerrain, phCoast);
+            DrawChunkLocal(cc, phBase, phGround, phCoast);
         }
     }
 
@@ -205,8 +236,11 @@ public class ChunkManager : MonoBehaviour
 
     private void RedrawAllLoadedChunks()
     {
-        foreach (var cc in chunkTerrain.Keys)
-            DrawChunkLocal(cc, chunkTerrain[cc], chunkCoast[cc]);
+        foreach (var cc in chunkGround.Keys)
+        {
+            chunkBase.TryGetValue(cc, out var b);
+            DrawChunkLocal(cc, b, chunkGround[cc], chunkCoast[cc]);
+        }
     }
 
     private IEnumerator LoaderLoop()
@@ -232,7 +266,6 @@ public class ChunkManager : MonoBehaviour
         }
     }
 
-    // global Unity tile -> global slippy pixel
     private long UnityTileToGlobalPxX(long globalUnityTileX) => Mod(globalUnityTileX, WorldPxSize);
 
     private long UnityTileToGlobalPxY(long globalUnityTileY)
@@ -250,8 +283,6 @@ public class ChunkManager : MonoBehaviour
         long baseGlobalUnityX = (long)cc.cx * size;
         long baseGlobalUnityY = (long)cc.cy * size;
 
-        // marching-squares corners sample (ox-1,oy-1)..(ox,oy), ox in [0..size]
-        // => need base samples from [-1..size] on both axes
         var neededTiles = new HashSet<(int tx, int ty)>();
         for (int y = -1; y <= size; y++)
         {
@@ -288,13 +319,12 @@ public class ChunkManager : MonoBehaviour
                 maskDict[(t.tx, t.ty)] = got;
         }
 
-        var terrainArr = new TileBase[size * size];
+        var groundArr = new TileBase[size * size];
         var coastArr = new TileBase[(size + 1) * (size + 1)];
 
         TileBase landDefault = config.grassTile != null ? config.grassTile : config.waterTile;
         TileBase waterDefault = config.waterTile != null ? config.waterTile : landDefault;
 
-        // Terrain (normal grid): land/water + variants on SAME tilemap
         for (int y = 0; y < size; y++)
         {
             for (int x = 0; x < size; x++)
@@ -305,14 +335,14 @@ public class ChunkManager : MonoBehaviour
                 bool isLand = SampleIsLand(gx, gy, maskDict);
                 int idx = y * size + x;
 
-                terrainArr[idx] = isLand
+                // ground tilemap = final variants
+                groundArr[idx] = isLand
                     ? PickLandVariant(gx, gy, landDefault)
                     : PickWaterVariant(gx, gy, waterDefault);
             }
             yield return null;
         }
 
-        // Coast (vertex grid): (size+1)x(size+1)
         for (int y = 0; y <= size; y++)
         {
             for (int x = 0; x <= size; x++)
@@ -328,10 +358,15 @@ public class ChunkManager : MonoBehaviour
         if (!neededNow.Contains(cc))
             yield break;
 
-        chunkTerrain[cc] = terrainArr;
+        chunkGround[cc] = groundArr;
         chunkCoast[cc] = coastArr;
 
-        DrawChunkLocal(cc, terrainArr, coastArr);
+        // base stays as placeholder (or you can clear it if you want)
+        chunkBase.TryGetValue(cc, out var baseArr);
+
+        DrawChunkLocal(cc, baseArr, groundArr, coastArr);
+
+        ChunkBuilt?.Invoke(cc, baseGlobalUnityX, baseGlobalUnityY, maskDict);
     }
 
     private bool SampleIsLand(long globalUnityX, long globalUnityY, Dictionary<(int, int), byte[]> maskDict)
@@ -357,7 +392,6 @@ public class ChunkManager : MonoBehaviour
         return false;
     }
 
-    // No skip for 0 and 15: returns whatever is in coastByMask[m] (can be null)
     private TileBase PickCoastTile_MarchingSquares_NoSkip(long ox, long oy, Dictionary<(int, int), byte[]> maskDict)
     {
         if (config.coastByMask == null || config.coastByMask.Length < 16)
@@ -418,7 +452,7 @@ public class ChunkManager : MonoBehaviour
         }
     }
 
-    private void DrawChunkLocal(ChunkCoord cc, TileBase[] terrainTiles, TileBase[] coastTiles)
+    private void DrawChunkLocal(ChunkCoord cc, TileBase[] baseTiles, TileBase[] groundTiles, TileBase[] coastTiles)
     {
         int size = config.chunkSize;
 
@@ -433,10 +467,14 @@ public class ChunkManager : MonoBehaviour
             return;
 
         var terrainBounds = new BoundsInt((int)lx, (int)ly, 0, size, size, 1);
-        terrainTilemap.SetTilesBlock(terrainBounds, terrainTiles);
+
+        if (baseTilemap != null && baseTiles != null)
+            baseTilemap.SetTilesBlock(terrainBounds, baseTiles);
+
+        groundTerrainTilemap.SetTilesBlock(terrainBounds, groundTiles);
 
         var coastBounds = new BoundsInt((int)lx, (int)ly, 0, size + 1, size + 1, 1);
-        coastTilemap.SetTilesBlock(coastBounds, coastTiles);
+        groundCoastTilemap.SetTilesBlock(coastBounds, coastTiles);
     }
 
     private void ClearChunkLocal(ChunkCoord cc)
@@ -459,8 +497,9 @@ public class ChunkManager : MonoBehaviour
         var terrainBounds = new BoundsInt((int)lx, (int)ly, 0, size, size, 1);
         var coastBounds = new BoundsInt((int)lx, (int)ly, 0, size + 1, size + 1, 1);
 
-        terrainTilemap.SetTilesBlock(terrainBounds, emptyTerrain);
-        coastTilemap.SetTilesBlock(coastBounds, emptyCoast);
+        baseTilemap?.SetTilesBlock(terrainBounds, emptyTerrain);
+        groundTerrainTilemap.SetTilesBlock(terrainBounds, emptyTerrain);
+        groundCoastTilemap.SetTilesBlock(coastBounds, emptyCoast);
     }
 
     private static TileBase[] MakeSolidBlock(int size, TileBase tile)

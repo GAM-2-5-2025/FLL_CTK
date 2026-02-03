@@ -47,7 +47,7 @@ TagManager:
   - name: Decor
     uniqueID: 628770469
     locked: 0
-  - name: Diggables
+  - name: Interactables
     uniqueID: 1610224945
     locked: 0
   - name: Collidables
